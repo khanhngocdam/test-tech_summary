@@ -1,0 +1,13 @@
+# Khóa API chỉ để ở .env khi chạy local, hoặc GitHub Secrets — tuyệt đối không commit
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.pyc
+_site/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/

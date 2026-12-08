@@ -1,0 +1,390 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T14:16:05+07:00",
+  "ai": {
+    "enabled": true,
+    "model": "Qwen/Qwen3.5-122B-A10B-FP8",
+    "usage": {
+      "prompt_tokens": 19707,
+      "completion_tokens": 9595,
+      "total_tokens": 29302
+    },
+    "error": null
+  },
+  "overview": "Thị trường tài chính sáng 8/12 ghi nhận vàng thế giới phục hồi trước cuộc họp Fed, trong khi tỷ giá USD trong nước giảm nhẹ nhờ hoán đổi của NHNN. Dữ liệu xuất nhập khẩu 11 tháng vượt mốc 1.100 tỷ USD, xuất siêu liên tiếp 3 tháng. Chính phủ yêu cầu xây dựng kịch bản tín dụng 2027 để đảm bảo tăng trưởng.",
+  "highlights": [
+    "Vàng SJC bán ra 137 triệu đồng/lượng, chênh lệch với thế giới khoảng 17 triệu đồng.",
+    "Xuất siêu tháng 11 đạt 4,24 tỷ USD, tổng 11 tháng xuất siêu dương.",
+    "Chính phủ yêu cầu kịch bản tín dụng 2027 trước ngày 10/12.",
+    "Mirae Asset dự báo GDP 2027 tăng 9,5%.",
+    "Giá dầu thế giới giảm dưới 90 USD/thùng."
+  ],
+  "gold_outlook": "Giá vàng miếng SJC giao dịch quanh 136,5 - 137 triệu đồng/lượng, cao hơn giá thế giới quy đổi khoảng 16,92 triệu đồng/lượng. Vàng thế giới giao dịch quanh 3.785,8 USD/ounce, biến động trước cuộc họp Fed. Chênh lệch trong nước - thế giới vẫn ở mức cao.",
+  "watchlist": [
+    "Kết quả cuộc họp chính sách tiền tệ của Fed ngày 9/12.",
+    "Điều chỉnh giá xăng dầu trong nước kỳ tới.",
+    "Kịch bản huy động vốn tín dụng 2027 của NHNN.",
+    "Diễn biến tỷ giá USD/VND sau các đợt hoán đổi."
+  ],
+  "items": [
+    {
+      "id": "c08",
+      "category": "vi-mo",
+      "headline": "Chính phủ yêu cầu xây dựng kịch bản tín dụng 2027",
+      "summary": "Chính phủ yêu cầu NHNN phối hợp Bộ Tài chính xây dựng kịch bản huy động vốn tín dụng năm 2027 trước ngày 10/12. Mục tiêu bảo đảm thanh khoản, kiểm soát lãi suất và hỗ trợ tăng trưởng.",
+      "key_figures": [
+        "Trước ngày 10/12/2026",
+        "Tăng trưởng GDP từ 10% trở lên"
+      ],
+      "impact": "Có thể định hướng dòng vốn tín dụng cho các dự án trọng điểm trong năm tới.",
+      "ai": true,
+      "original_title": "Chính phủ yêu cầu xây dựng kịch bản huy động vốn đầu tư từ nguồn tín dụng năm 2027",
+      "source": {
+        "name": "VnEconomy",
+        "url": "https://vneconomy.vn/chinh-phu-yeu-cau-xay-dung-kich-ban-huy-dong-von-dau-tu-tu-nguon-tin-dung-nam-2027.htm",
+        "published": "2026-12-08T13:16+07:00"
+      },
+      "also": [],
+      "rank": 1
+    },
+    {
+      "id": "c28",
+      "category": "vi-mo",
+      "headline": "Xuất nhập khẩu 11 tháng 2026 vượt 1.100 tỷ USD",
+      "summary": "Tổng kim ngạch xuất nhập khẩu 11 tháng đạt 1.137,17 tỷ USD, tăng 35,2%. Tháng 11 xuất siêu 4,24 tỷ USD, đánh dấu tháng thứ ba liên tiếp cán cân thương mại dương.",
+      "key_figures": [
+        "1.137,17 tỷ USD",
+        "Xuất siêu 4,24 tỷ USD"
+      ],
+      "impact": "Góp phần cải thiện cán cân thanh toán và ổn định vĩ mô.",
+      "ai": true,
+      "original_title": "Nâng tầm vai trò “cầu nối thực chất” của hệ thống Thương vụ Việt Nam ở nước ngoài",
+      "source": {
+        "name": "Nhân Dân",
+        "url": "https://nhandan.vn/nang-tam-vai-tro-cau-noi-thuc-chat-cua-he-thong-thuong-vu-viet-nam-o-nuoc-ngoai-post1008428.html",
+        "published": "2026-12-08T12:23+07:00"
+      },
+      "also": [],
+      "rank": 2
+    },
+    {
+      "id": "c31",
+      "category": "vi-mo",
+      "headline": "Đề xuất hạ ngưỡng miễn thuế nhập khẩu xuống 100.000 đồng",
+      "summary": "Bộ Tài chính đề xuất hạ ngưỡng miễn thuế từ 1 triệu đồng xuống 100.000 đồng cho đơn hàng online, thay vì giữ nguyên theo Nghị định 417 từ 1/3/2027.",
+      "key_figures": [
+        "1 triệu đồng",
+        "100.000 đồng"
+      ],
+      "impact": "Tác động trực tiếp đến chi phí mua sắm hàng ngoại và doanh nghiệp thương mại điện tử.",
+      "ai": true,
+      "original_title": "Miễn thuế đơn hàng nhập khẩu đến 1 triệu đồng: Giữ nguyên hay hạ xuống 100.000 đồng?",
+      "source": {
+        "name": "Dân trí",
+        "url": "https://dantri.com.vn/kinh-doanh/mien-thue-don-hang-nhap-khau-den-1-trieu-dong-giu-nguyen-hay-ha-xuong-100000-dong-20261208112949548.htm",
+        "published": "2026-12-08T11:57+07:00"
+      },
+      "also": [],
+      "rank": 3
+    },
+    {
+      "id": "c01",
+      "category": "vang",
+      "headline": "Vàng thế giới bật tăng hơn 40 USD, SJC bán 137 triệu đồng",
+      "summary": "Giá vàng thế giới phục hồi hơn 40 USD/ounce trong đêm 7/12, tiến sát mốc 3.800 USD. Trong nước, SJC bán ra ở mức 137 triệu đồng/lượng.",
+      "key_figures": [
+        "40 USD/ounce",
+        "137 triệu đồng/lượng"
+      ],
+      "impact": "Tâm lý nhà đầu tư thận trọng trước cuộc họp chính sách của Fed.",
+      "ai": true,
+      "original_title": "Giá vàng hôm nay 8-12: Vàng thế giới bật tăng hơn 40 USD trong đêm, SJC bán giá 137 triệu/lượng",
+      "source": {
+        "name": "Tuổi Trẻ",
+        "url": "https://tuoitre.vn/gia-vang-hom-nay-8-12-vang-the-gioi-bat-tang-hon-40-usd-trong-dem-sjc-ban-gia-137-trieu-luong-100261208064833593.htm",
+        "published": "2026-12-08T07:06+07:00"
+      },
+      "also": [],
+      "rank": 4
+    },
+    {
+      "id": "c06",
+      "category": "chung-khoan",
+      "headline": "VN-Index giảm nhẹ, khối ngoại mua ròng 50,7 tỷ đồng",
+      "summary": "Phiên 7/12, VN-Index giảm 1,75 điểm về 1.657,80 điểm do áp lực nhóm bất động sản. Thanh khoản HoSE đạt 14.069 tỷ đồng.",
+      "key_figures": [
+        "1.657,80 điểm",
+        "50,7 tỷ đồng"
+      ],
+      "impact": "Dòng tiền ngoại vẫn hỗ trợ thị trường dù chỉ số điều chỉnh nhẹ.",
+      "ai": true,
+      "original_title": "[Infographic] Chứng khoán ngày 7/12: VN-Index giảm nhẹ, khối ngoại mua ròng 50,7 tỷ đồng",
+      "source": {
+        "name": "Nhân Dân",
+        "url": "https://nhandan.vn/infographic-chung-khoan-ngay-712-vn-index-giam-nhe-khoi-ngoai-mua-rong-507-ty-dong-post1008292.html",
+        "published": "2026-12-07T20:02+07:00"
+      },
+      "also": [],
+      "rank": 5
+    },
+    {
+      "id": "c10",
+      "category": "chung-khoan",
+      "headline": "Mirae Asset dự báo GDP Việt Nam 2027 tăng 9,5%",
+      "summary": "Chứng khoán Mirae Asset dự báo GDP 2027 tăng 9,5%, kịch bản tích cực đạt 10,6%. Động lực chính đến từ tích lũy tài sản và đầu tư công.",
+      "key_figures": [
+        "9,5%",
+        "10,6%"
+      ],
+      "impact": "Kịch bản tăng trưởng cao có thể thu hút dòng vốn đầu tư dài hạn.",
+      "ai": true,
+      "original_title": "Mirae Asset: Chứng khoán năm 2027 trước sức ép lãi suất và lộ trình giải ngân của khối ngoại sau nâng hạng",
+      "source": {
+        "name": "Tin nhanh Chứng khoán",
+        "url": "https://www.tinnhanhchungkhoan.vn/mirae-asset-chung-khoan-nam-2027-truoc-suc-ep-lai-suat-va-lo-trinh-giai-ngan-cua-khoi-ngoai-sau-nang-hang-post402767.html",
+        "published": "2026-12-07T16:25+07:00"
+      },
+      "also": [],
+      "rank": 6
+    },
+    {
+      "id": "c17",
+      "category": "tien-te",
+      "headline": "Giá USD ngân hàng giảm sau các đợt hoán đổi ngoại tệ",
+      "summary": "Giá USD tại các ngân hàng thương mại giảm mạnh sau hoán đổi của NHNN. Vietcombank bán ra 26.200 đồng/USD, thấp hơn đỉnh 320 đồng.",
+      "key_figures": [
+        "26.200 đồng/USD",
+        "giảm 320 đồng/USD"
+      ],
+      "impact": "Áp lực tỷ giá giảm, hỗ trợ ổn định thị trường tiền tệ.",
+      "ai": true,
+      "original_title": "Giá USD ngân hàng liên tục đi xuống sau các đợt hoán đổi ngoại tệ",
+      "source": {
+        "name": "Tuổi Trẻ",
+        "url": "https://tuoitre.vn/gia-usd-ngan-hang-lien-tuc-di-xuong-sau-cac-dot-hoan-doi-ngoai-te-100261207232826776.htm",
+        "published": "2026-12-07T23:44+07:00"
+      },
+      "also": [],
+      "rank": 7
+    },
+    {
+      "id": "c15",
+      "category": "tien-te",
+      "headline": "Sáu ngân hàng có lãi suất tiết kiệm trên 8,5%/năm",
+      "summary": "PVcomBank niêm yết lãi suất 10%/năm cho tiền gửi 12-13 tháng với điều kiện số tiền từ 2.000 tỷ đồng. MSB, SCB cũng có mức ưu đãi cao.",
+      "key_figures": [
+        "8,5%/năm",
+        "10%/năm"
+      ],
+      "impact": "Cạnh tranh huy động vốn cuối năm gia tăng, lợi ích cho nhà đầu tư lớn.",
+      "ai": true,
+      "original_title": "Lãi suất ngân hàng ngày 8/12: Điểm danh những ngân hàng có lãi suất trên 8,5%",
+      "source": {
+        "name": "VietnamPlus (TTXVN)",
+        "url": "https://www.vietnamplus.vn/lai-suat-ngan-hang-ngay-812-diem-danh-nhung-ngan-hang-co-lai-suat-tren-85-post1153094.vnp",
+        "published": "2026-12-08T08:49+07:00"
+      },
+      "also": [],
+      "rank": 8
+    },
+    {
+      "id": "c25",
+      "category": "quoc-te",
+      "headline": "Chứng khoán Mỹ giảm, giá dầu thế giới trượt gần 2%",
+      "summary": "Chỉ số Nasdaq giảm 1,49%, Dow Jones giảm 0,67% do cổ phiếu công nghệ bị bán. Giá dầu Brent giảm 1,9% xuống dưới 90 USD/thùng.",
+      "key_figures": [
+        "1,49%",
+        "90 USD/thùng"
+      ],
+      "impact": "Áp lực từ thị trường Mỹ và năng lượng có thể ảnh hưởng tâm lý toàn cầu.",
+      "ai": true,
+      "original_title": "Chứng khoán Mỹ giảm mạnh vì cổ phiếu công nghệ tiếp tục bị bán tháo, giá dầu trượt gần 2%",
+      "source": {
+        "name": "VnEconomy",
+        "url": "https://vneconomy.vn/chung-khoan-my-giam-manh-vi-co-phieu-cong-nghe-tiep-tuc-bi-ban-thao-gia-dau-truot-gan-2.htm",
+        "published": "2026-12-08T08:15+07:00"
+      },
+      "also": [],
+      "rank": 9
+    },
+    {
+      "id": "c34",
+      "category": "hang-hoa",
+      "headline": "Giá xăng dầu thế giới giảm, trong nước chờ điều chỉnh",
+      "summary": "Giá dầu Brent giảm 1,9% xuống 89,89 USD/thùng. Trong nước, giá xăng dầu đang chờ cơ chế điều chỉnh mới.",
+      "key_figures": [
+        "89,89 USD/thùng",
+        "giảm 1,9%"
+      ],
+      "impact": "Giá xăng trong nước có thể giảm trong kỳ điều chỉnh tới.",
+      "ai": true,
+      "original_title": "Giá xăng dầu hôm nay 8/12: Thế giới giảm, trong nước chờ điều chỉnh",
+      "source": {
+        "name": "VietnamNet",
+        "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-8-12-the-gioi-giam-trong-nuoc-dieu-chinh-2583001.html",
+        "published": "2026-12-08T08:47+07:00"
+      },
+      "also": [],
+      "rank": 10
+    }
+  ],
+  "market": {
+    "fetched_at": "2026-12-08T14:16:22+07:00",
+    "errors": [],
+    "gold_domestic": {
+      "source": "SJC",
+      "url": "https://sjc.com.vn",
+      "branch": "TP.HCM",
+      "updated": "2026-12-08T09:40+07:00",
+      "unit": "đồng/lượng",
+      "rows": [
+        {
+          "name": "Vàng miếng SJC",
+          "buy": 132500000.0,
+          "sell": 136500000.0
+        },
+        {
+          "name": "Vàng nhẫn SJC 99,99%",
+          "buy": 132300000.0,
+          "sell": 136300000.0
+        },
+        {
+          "name": "Nữ trang 99,99%",
+          "buy": 131800000.0,
+          "sell": 135800000.0
+        }
+      ]
+    },
+    "gold_world": {
+      "source": "gold-api.com",
+      "url": "https://gold-api.com",
+      "label": "Vàng giao ngay (XAU/USD)",
+      "price": 3785.76001,
+      "updated": "2026-12-08T07:16:24Z"
+    },
+    "fx": {
+      "source": "Vietcombank",
+      "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+      "updated": "2026-12-08T14:16+07:00",
+      "unit": "đồng",
+      "rows": [
+        {
+          "code": "USD",
+          "buy": 25790.0,
+          "transfer": 25820.0,
+          "sell": 26200.0
+        },
+        {
+          "code": "EUR",
+          "buy": 27544.02,
+          "transfer": 27822.24,
+          "sell": 28996.64
+        },
+        {
+          "code": "JPY",
+          "buy": 156.23,
+          "transfer": 157.8,
+          "sell": 166.99
+        },
+        {
+          "code": "CNY",
+          "buy": 3802.8,
+          "transfer": 3841.21,
+          "sell": 3964.3
+        },
+        {
+          "code": "GBP",
+          "buy": 32922.05,
+          "transfer": 33254.59,
+          "sell": 34320.16
+        }
+      ]
+    },
+    "derived": {
+      "world_vnd_per_luong": 119584998,
+      "usd_rate_used": 26200.0,
+      "spread_sjc_vs_world": 16915002
+    }
+  },
+  "stats": {
+    "articles_total": 1652,
+    "articles_recent": 334,
+    "window_hours": 24,
+    "candidates": 36
+  },
+  "sources": [
+    {
+      "name": "VnExpress",
+      "home": "https://vnexpress.net",
+      "ok": true,
+      "recent": 12
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "home": "https://tuoitre.vn",
+      "ok": true,
+      "recent": 48
+    },
+    {
+      "name": "Thanh Niên",
+      "home": "https://thanhnien.vn",
+      "ok": true,
+      "recent": 24
+    },
+    {
+      "name": "Dân trí",
+      "home": "https://dantri.com.vn",
+      "ok": true,
+      "recent": 21
+    },
+    {
+      "name": "VietnamNet",
+      "home": "https://vietnamnet.vn",
+      "ok": true,
+      "recent": 20
+    },
+    {
+      "name": "Báo Điện tử Chính phủ",
+      "home": "https://baochinhphu.vn",
+      "ok": true,
+      "recent": 13
+    },
+    {
+      "name": "Nhân Dân",
+      "home": "https://nhandan.vn",
+      "ok": true,
+      "recent": 32
+    },
+    {
+      "name": "VnEconomy",
+      "home": "https://vneconomy.vn",
+      "ok": true,
+      "recent": 21
+    },
+    {
+      "name": "VietnamPlus (TTXVN)",
+      "home": "https://www.vietnamplus.vn",
+      "ok": true,
+      "recent": 50
+    },
+    {
+      "name": "VTV",
+      "home": "https://vtv.vn",
+      "ok": true,
+      "recent": 16
+    },
+    {
+      "name": "Tiền Phong",
+      "home": "https://tienphong.vn",
+      "ok": true,
+      "recent": 27
+    },
+    {
+      "name": "Tin nhanh Chứng khoán",
+      "home": "https://www.tinnhanhchungkhoan.vn",
+      "ok": true,
+      "recent": 50
+    }
+  ]
+}

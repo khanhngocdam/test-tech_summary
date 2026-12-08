@@ -1,0 +1,95 @@
+name: Bản tin sáng & deploy GitHub Pages
+
+on:
+  schedule:
+    # 01:00 UTC = 08:00 giờ Việt Nam. GitHub có thể chạy trễ vài phút đến vài chục phút khi tải cao.
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      no_llm:
+        description: "Không gọi LLM (chỉ crawl + xếp hạng theo từ khóa)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "**.md"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-report-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # Chỉ crawl + gọi LLM khi chạy theo lịch hoặc bấm "Run workflow".
+      # Khi push code (sửa giao diện), chỉ deploy lại, không tốn lượt gọi LLM.
+      - name: Thu thập tin & tổng hợp bằng LLM
+        if: github.event_name != 'push'
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODELS: ${{ vars.LLM_MODELS }}
+          LLM_THINKING: ${{ vars.LLM_THINKING }}
+        run: |
+          if [ "${{ inputs.no_llm }}" = "true" ]; then
+            python scripts/build_report.py --no-llm
+          else
+            python scripts/build_report.py
+          fi
+
+      - name: Lưu dữ liệu vào repo
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --staged --quiet; then
+            echo "Không có thay đổi dữ liệu."
+            exit 0
+          fi
+          git commit -m "Bản tin ngày $(TZ=Asia/Ho_Chi_Minh date +%F)"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Không thể lưu bản tin sau 3 lần thử."
+          exit 1
+
+      - name: Chuẩn bị site tĩnh
+        run: |
+          mkdir -p _site
+          cp -r index.html assets data _site/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

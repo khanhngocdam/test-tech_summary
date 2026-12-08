@@ -1,0 +1,65 @@
+{
+  "_ghi_chu": "Danh sách báo điện tử chính thống và RSS chuyên mục kinh tế – tài chính. Thêm/bớt nguồn tại đây, không cần sửa code.",
+  "sources": [
+    {
+      "name": "VnExpress",
+      "home": "https://vnexpress.net",
+      "feeds": ["https://vnexpress.net/rss/kinh-doanh.rss"]
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "home": "https://tuoitre.vn",
+      "feeds": ["https://tuoitre.vn/rss/kinh-doanh.rss"]
+    },
+    {
+      "name": "Thanh Niên",
+      "home": "https://thanhnien.vn",
+      "feeds": ["https://thanhnien.vn/rss/kinh-te.rss"]
+    },
+    {
+      "name": "Dân trí",
+      "home": "https://dantri.com.vn",
+      "feeds": ["https://dantri.com.vn/rss/kinh-doanh.rss"]
+    },
+    {
+      "name": "VietnamNet",
+      "home": "https://vietnamnet.vn",
+      "feeds": ["https://vietnamnet.vn/rss/kinh-doanh.rss"]
+    },
+    {
+      "name": "Báo Điện tử Chính phủ",
+      "home": "https://baochinhphu.vn",
+      "feeds": ["https://baochinhphu.vn/kinh-te.rss"]
+    },
+    {
+      "name": "Nhân Dân",
+      "home": "https://nhandan.vn",
+      "feeds": ["https://nhandan.vn/rss/kinhte-1185.rss"]
+    },
+    {
+      "name": "VnEconomy",
+      "home": "https://vneconomy.vn",
+      "feeds": ["https://vneconomy.vn/tai-chinh.rss", "https://vneconomy.vn/chung-khoan.rss"]
+    },
+    {
+      "name": "VietnamPlus (TTXVN)",
+      "home": "https://www.vietnamplus.vn",
+      "feeds": ["https://www.vietnamplus.vn/rss/kinhte-311.rss"]
+    },
+    {
+      "name": "VTV",
+      "home": "https://vtv.vn",
+      "feeds": ["https://vtv.vn/rss/kinh-te.rss"]
+    },
+    {
+      "name": "Tiền Phong",
+      "home": "https://tienphong.vn",
+      "feeds": ["https://tienphong.vn/rss/kinh-te-3.rss"]
+    },
+    {
+      "name": "Tin nhanh Chứng khoán",
+      "home": "https://www.tinnhanhchungkhoan.vn",
+      "feeds": ["https://www.tinnhanhchungkhoan.vn/rss/home.rss"]
+    }
+  ]
+}
