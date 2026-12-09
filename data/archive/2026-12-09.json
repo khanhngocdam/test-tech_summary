@@ -1,0 +1,421 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T19:34:18+07:00",
+  "ai": {
+    "enabled": true,
+    "model": "Qwen/Qwen3.5-122B-A10B-FP8",
+    "usage": {
+      "prompt_tokens": 19465,
+      "completion_tokens": 9109,
+      "total_tokens": 28574
+    },
+    "error": null
+  },
+  "overview": "Kinh tế Việt Nam sáng nay ghi nhận nhiều tín hiệu tích cực với ADB nâng dự báo tăng trưởng GDP 2026 lên 9% và Thủ tướng thông báo hoàn tất đàm phán thương mại với Mỹ. Thị trường chứng khoán VN-Index bật tăng gần 30 điểm, trong khi giá vàng thế giới điều chỉnh nhẹ trước quyết định lãi suất của Fed. Tỷ giá USD trong nước giảm nhẹ, phản ánh tâm lý thận trọng của nhà đầu tư.",
+  "highlights": [
+    "ADB nâng dự báo tăng trưởng GDP Việt Nam 2026 lên 9%.",
+    "Thủ tướng thông báo hoàn tất đàm phán thuế đối ứng với Hoa Kỳ.",
+    "VN-Index tăng 29 điểm, nhóm bất động sản dẫn dắt thị trường.",
+    "Moody’s nâng hạng tín nhiệm BIDV lên nhóm cao nhất Việt Nam.",
+    "Giá vàng thế giới lùi sát mốc 3.750 USD/ounce chờ tin Fed."
+  ],
+  "gold_outlook": "Giá vàng thế giới giao dịch quanh mức 3.777,1 USD/ounce, giảm nhẹ 0,23% so với phiên trước. Trong nước, giá vàng miếng SJC niêm yết khoảng 136,5 triệu đồng/lượng, cao hơn giá thế giới quy đổi khoảng 17,5 triệu đồng/lượng. Chênh lệch trong nước – thế giới vẫn ở mức cao, phản ánh áp lực cung cầu nội địa và tâm lý chờ đợi chính sách.",
+  "watchlist": [
+    "Quyết định lãi suất của Fed công bố vào sáng 10/12.",
+    "Diễn biến giá vàng trong nước sau khi Fed chốt lãi suất.",
+    "Thanh khoản thị trường chứng khoán trong phiên giao dịch tiếp theo.",
+    "Kết quả đàm phán thương mại Việt Nam – Hoa Kỳ."
+  ],
+  "items": [
+    {
+      "id": "c12",
+      "category": "vi-mo",
+      "headline": "ADB nâng dự báo tăng trưởng kinh tế Việt Nam năm 2026 lên 9%",
+      "summary": "Ngân hàng Phát triển châu Á (ADB) nâng dự báo tăng trưởng GDP Việt Nam năm 2026 từ 7,8% lên 9% trong báo cáo tháng 12. Động lực chính là xuất khẩu mạnh và đầu tư công gia tăng, đưa Việt Nam thành điểm sáng khu vực.",
+      "key_figures": [
+        "9% tăng trưởng GDP 2026",
+        "7,8% dự báo tháng 9",
+        "8,2% dự báo 2027"
+      ],
+      "impact": "Dự báo tích cực này có thể củng cố niềm tin của nhà đầu tư vào triển vọng kinh tế Việt Nam.",
+      "ai": true,
+      "original_title": "ADB nâng dự báo tăng trưởng kinh tế Việt Nam",
+      "source": {
+        "name": "Tiền Phong",
+        "url": "https://tienphong.vn/adb-nang-du-bao-tang-truong-kinh-te-viet-nam-post1901411.tpo",
+        "published": "2026-12-09T11:45+07:00"
+      },
+      "also": [
+        {
+          "name": "VietnamPlus (TTXVN)",
+          "url": "https://www.vietnamplus.vn/adb-nang-du-bao-tang-truong-kinh-te-viet-nam-nam-2026-len-9-post1153413.vnp"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/world-bank-adb-dong-loat-nang-du-bao-tang-truong-viet-nam-5154091.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": "c30",
+      "category": "vi-mo",
+      "headline": "Thủ tướng: Việt Nam hoàn tất đàm phán thuế đối ứng với Hoa Kỳ",
+      "summary": "Tại Diễn đàn Doanh nghiệp Việt Nam 2026, Thủ tướng Lê Minh Hưng thông báo hai bên đã hoàn tất đàm phán Hiệp định Thương mại đối ứng. Kết quả sẽ sớm được công bố chính thức.",
+      "key_figures": [
+        "Diễn đàn Doanh nghiệp Việt Nam 2026"
+      ],
+      "impact": "Thông tin này có thể tác động tích cực đến tâm lý thị trường và dòng vốn đầu tư nước ngoài.",
+      "ai": true,
+      "original_title": "Thủ tướng: Việt Nam hoàn tất đàm phán thuế đối ứng với Hoa Kỳ",
+      "source": {
+        "name": "VietnamNet",
+        "url": "https://vietnamnet.vn/thu-tuong-viet-nam-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-voi-hoa-ky-2583567.html",
+        "published": "2026-12-09T17:26+07:00"
+      },
+      "also": [
+        {
+          "name": "VTV",
+          "url": "https://vtv.vn/thu-tuong-viet-nam-da-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-voi-hoa-ky-100261209131147835.htm"
+        },
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/kinh-doanh/thu-tuong-viet-nam-hoan-tat-dam-phan-voi-my-chuan-bi-cong-bo-ket-qua-20261209135143014.htm"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": "c13",
+      "category": "chung-khoan",
+      "headline": "VN-Index bật tăng gần 30 điểm, nhóm bất động sản dẫn dắt",
+      "summary": "Phiên giao dịch 9/12 chứng kiến VN-Index tăng 29,02 điểm lên 1.671,98 điểm. Nhóm bất động sản và chứng khoán dẫn dắt đà tăng, khối ngoại mua ròng trên cả hai sàn.",
+      "key_figures": [
+        "1.671,98 điểm",
+        "29,02 điểm tăng",
+        "10.600 tỷ đồng thanh khoản"
+      ],
+      "impact": "Diễn biến tích cực này có thể thu hút dòng tiền quay trở lại thị trường chứng khoán trong phiên tới.",
+      "ai": true,
+      "original_title": "VN-Index bật tăng gần 30 điểm, nhóm bất động sản dẫn dắt thị trường",
+      "source": {
+        "name": "VietnamPlus (TTXVN)",
+        "url": "https://www.vietnamplus.vn/vn-index-bat-tang-gan-30-diem-nhom-bat-dong-san-dan-dat-thi-truong-post1153533.vnp",
+        "published": "2026-12-09T17:01+07:00"
+      },
+      "also": [
+        {
+          "name": "VTV",
+          "url": "https://vtv.vn/vn-index-bat-tang-gan-30-diem-100261209165837746.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/vn-index-tang-gan-30-diem-5154286.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "c02",
+      "category": "vang",
+      "headline": "Giá vàng thế giới hụt hơi; vàng nhẫn SJC và PNJ lệch 2,7 triệu đồng/lượng",
+      "summary": "Giá vàng thế giới lùi sát mốc 3.750 USD/ounce trước giờ Fed chốt lãi suất. Trong nước, vàng nhẫn SJC bán ra 136,3 triệu đồng/lượng, trong khi PNJ chỉ niêm yết ở mức 133,6 triệu đồng/lượng.",
+      "key_figures": [
+        "3.750 USD/ounce",
+        "136,3 triệu đồng/lượng SJC",
+        "133,6 triệu đồng/lượng PNJ"
+      ],
+      "impact": "Chênh lệch giá giữa các thương hiệu có thể ảnh hưởng đến quyết định mua bán của người tiêu dùng.",
+      "ai": true,
+      "original_title": "Giá vàng hôm nay 9-12: Vàng thế giới hụt hơi; vàng nhẫn SJC và PNJ lệch 2,7 triệu đồng/lượng",
+      "source": {
+        "name": "Tuổi Trẻ",
+        "url": "https://tuoitre.vn/gia-vang-hom-nay-9-12-vang-the-gioi-hut-hoi-vang-nhan-sjc-va-pnj-lech-27-trieu-dong-luong-100261209070144274.htm",
+        "published": "2026-12-09T07:16+07:00"
+      },
+      "also": [
+        {
+          "name": "Tiền Phong",
+          "url": "https://tienphong.vn/gia-vang-giam-1-trieu-dongluong-post1901409.tpo"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": "c07",
+      "category": "doanh-nghiep",
+      "headline": "Moody’s nâng hạng tín nhiệm BIDV lên nhóm cao nhất Việt Nam",
+      "summary": "Moody’s nâng xếp hạng tiền gửi và nhà phát hành dài hạn của BIDV lên Ba1, ngang mức tín nhiệm quốc gia Việt Nam với triển vọng Ổn định. Đây là ngân hàng Việt Nam đầu tiên được xếp hạng tín nhiệm quốc tế.",
+      "key_figures": [
+        "Hạng Ba1",
+        "Triển vọng Ổn định"
+      ],
+      "impact": "Việc nâng hạng này có thể giúp BIDV tiếp cận nguồn vốn quốc tế với chi phí thấp hơn.",
+      "ai": true,
+      "original_title": "Moody’s nâng hạng tín nhiệm BIDV lên nhóm cao nhất Việt Nam",
+      "source": {
+        "name": "VietnamPlus (TTXVN)",
+        "url": "https://www.vietnamplus.vn/moodys-nang-hang-tin-nhiem-bidv-len-nhom-cao-nhat-viet-nam-post1153322.vnp",
+        "published": "2026-12-09T10:59+07:00"
+      },
+      "also": [
+        {
+          "name": "Tiền Phong",
+          "url": "https://tienphong.vn/moodys-nang-hang-tin-nhiem-bidv-len-nhom-cao-nhat-viet-nam-post1901417.tpo"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "c20",
+      "category": "tien-te",
+      "headline": "USD ngân hàng và tự do cùng giảm trước giờ Fed công bố lãi suất",
+      "summary": "Sáng 9/12, giá USD tại các ngân hàng thương mại giảm 5-30 đồng so với phiên trước. Thị trường tự do cũng giao dịch quanh mức 26.300 đồng/USD, trong khi tỷ giá trung tâm là 25.694 đồng/USD.",
+      "key_figures": [
+        "25.694 đồng/USD tỷ giá trung tâm",
+        "26.300 đồng/USD thị trường tự do"
+      ],
+      "impact": "Áp lực giảm giá USD có thể hỗ trợ ổn định tỷ giá trong nước trước quyết định của Fed.",
+      "ai": true,
+      "original_title": "USD ngân hàng và tự do cùng giảm trước giờ Fed công bố lãi suất",
+      "source": {
+        "name": "Dân trí",
+        "url": "https://dantri.com.vn/kinh-doanh/usd-ngan-hang-va-tu-do-cung-giam-truoc-gio-fed-cong-bo-lai-suat-20261209123847580.htm",
+        "published": "2026-12-09T14:24+07:00"
+      },
+      "also": [],
+      "rank": 6
+    },
+    {
+      "id": "c21",
+      "category": "chung-khoan",
+      "headline": "Tập trung cổ phiếu niêm yết: Bước chuyển chiến lược tái cấu trúc thị trường",
+      "summary": "Cổ phiếu niêm yết trên HNX dự kiến chuyển sang HoSE từ ngày 28/12/2026. Cơ chế phân loại mới nhằm xây dựng thị trường tập trung, minh bạch và hiệu quả hơn theo Thông tư 139/2025/TT-BTC.",
+      "key_figures": [
+        "28/12/2026",
+        "Thông tư số 139/2025/TT-BTC"
+      ],
+      "impact": "Việc tái cấu trúc này có thể nâng cao hiệu quả quản lý và chất lượng hàng hóa trên thị trường vốn.",
+      "ai": true,
+      "original_title": "Tập trung cổ phiếu niêm yết: Bước chuyển chiến lược tái cấu trúc thị trường",
+      "source": {
+        "name": "VietnamPlus (TTXVN)",
+        "url": "https://www.vietnamplus.vn/tap-trung-co-phieu-niem-yet-buoc-chuyen-chien-luoc-tai-cau-truc-thi-truong-post1153573.vnp",
+        "published": "2026-12-09T19:29+07:00"
+      },
+      "also": [],
+      "rank": 7
+    },
+    {
+      "id": "c22",
+      "category": "tien-te",
+      "headline": "Lãi suất ngân hàng hôm nay 9/12: Gửi 300 triệu, nhận gần 12 triệu sau 6 tháng",
+      "summary": "Ngân hàng MB áp dụng mức lãi suất ưu đãi lên đến 7,9%/năm cho khách hàng gửi tiết kiệm trực tuyến kỳ hạn 6-12 tháng trong tháng 12. Mức lãi suất này cao hơn đáng kể so với niêm yết thông thường.",
+      "key_figures": [
+        "7,9%/năm",
+        "300 triệu đồng",
+        "12 triệu đồng tiền lãi"
+      ],
+      "impact": "Mức lãi suất hấp dẫn này có thể thu hút dòng tiền gửi tiết kiệm ngắn hạn vào ngân hàng.",
+      "ai": true,
+      "original_title": "Lãi suất ngân hàng hôm nay 9/12: Gửi 300 triệu, nhận gần 12 triệu sau 6 tháng",
+      "source": {
+        "name": "VietnamNet",
+        "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-9-12-2026-ky-han-6-thang-7-9-nam-2583324.html",
+        "published": "2026-12-09T10:06+07:00"
+      },
+      "also": [],
+      "rank": 8
+    },
+    {
+      "id": "c06",
+      "category": "vi-mo",
+      "headline": "WB: Kinh tế Việt Nam tăng trưởng cao, áp lực nguồn vốn gia tăng",
+      "summary": "Ngân hàng Thế giới (WB) nhận định kinh tế Việt Nam có thể đạt mức tăng trưởng cao nhất trong ba thập kỷ vào năm 2026. Tuy nhiên, nhu cầu vốn gia tăng và áp lực thanh khoản là thách thức lớn.",
+      "key_figures": [
+        "9,95% tăng trưởng quý III",
+        "9,0% tăng trưởng 9 tháng"
+      ],
+      "impact": "Báo cáo này nhấn mạnh nhu cầu đa dạng hóa nguồn lực tài chính để duy trì đà tăng trưởng.",
+      "ai": true,
+      "original_title": "WB: Kinh tế Việt Nam tăng trưởng cao, áp lực nguồn vốn gia tăng",
+      "source": {
+        "name": "Tin nhanh Chứng khoán",
+        "url": "https://www.tinnhanhchungkhoan.vn/wb-kinh-te-viet-nam-tang-truong-cao-ap-luc-nguon-von-gia-tang-post402886.html",
+        "published": "2026-12-09T13:59+07:00"
+      },
+      "also": [
+        {
+          "name": "VietnamPlus (TTXVN)",
+          "url": "https://www.vietnamplus.vn/wb-kinh-te-viet-nam-tang-truong-92-can-phat-huy-noi-luc-post1153483.vnp"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "id": "c35",
+      "category": "hang-hoa",
+      "headline": "Giá xăng dầu hôm nay 9/12: Thế giới tăng, trong nước chiều mai điều chỉnh",
+      "summary": "Giá dầu Brent tăng 1% lên 90,75 USD/thùng, dầu WTI tăng 0,9% lên 82,29 USD/thùng do nguy cơ gián đoạn nguồn cung từ Trung Đông. Trong nước, giá xăng dầu sẽ được điều chỉnh vào chiều mai.",
+      "key_figures": [
+        "90,75 USD/thùng Brent",
+        "82,29 USD/thùng WTI"
+      ],
+      "impact": "Giá dầu thế giới tăng có thể dẫn đến điều chỉnh giá xăng dầu trong nước vào kỳ điều chỉnh tới.",
+      "ai": true,
+      "original_title": "Giá xăng dầu hôm nay 9/12: Thế giới tăng, trong nước chiều mai điều chỉnh",
+      "source": {
+        "name": "VietnamNet",
+        "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-9-12-the-gioi-tang-trong-nuoc-dieu-chinh-2583321.html",
+        "published": "2026-12-09T07:43+07:00"
+      },
+      "also": [],
+      "rank": 10
+    }
+  ],
+  "market": {
+    "fetched_at": "2026-12-09T19:34:32+07:00",
+    "errors": [
+      "gold_domestic: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "gold_domestic": null,
+    "gold_world": {
+      "source": "gold-api.com",
+      "url": "https://gold-api.com",
+      "label": "Vàng giao ngay (XAU/USD)",
+      "price": 3777.100098,
+      "updated": "2026-12-09T12:34:06Z",
+      "change": -8.66,
+      "change_pct": -0.23
+    },
+    "fx": {
+      "source": "Vietcombank",
+      "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+      "updated": "2026-12-09T19:23+07:00",
+      "unit": "đồng",
+      "rows": [
+        {
+          "code": "USD",
+          "buy": 25730.0,
+          "transfer": 25760.0,
+          "sell": 26140.0,
+          "sell_change": -60.0
+        },
+        {
+          "code": "EUR",
+          "buy": 27465.26,
+          "transfer": 27742.69,
+          "sell": 28913.83,
+          "sell_change": -82.81
+        },
+        {
+          "code": "JPY",
+          "buy": 155.06,
+          "transfer": 156.63,
+          "sell": 165.74,
+          "sell_change": -1.25
+        },
+        {
+          "code": "CNY",
+          "buy": 3788.62,
+          "transfer": 3826.89,
+          "sell": 3949.53,
+          "sell_change": -14.77
+        },
+        {
+          "code": "GBP",
+          "buy": 32939.6,
+          "transfer": 33272.33,
+          "sell": 34338.59,
+          "sell_change": 18.43
+        }
+      ]
+    },
+    "derived": {
+      "world_vnd_per_luong": 119038215,
+      "usd_rate_used": 26140.0
+    },
+    "compared_with": "2026-12-08"
+  },
+  "stats": {
+    "articles_total": 1653,
+    "articles_recent": 390,
+    "window_hours": 24,
+    "candidates": 36
+  },
+  "sources": [
+    {
+      "name": "VnExpress",
+      "home": "https://vnexpress.net",
+      "ok": true,
+      "recent": 13
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "home": "https://tuoitre.vn",
+      "ok": true,
+      "recent": 41
+    },
+    {
+      "name": "Thanh Niên",
+      "home": "https://thanhnien.vn",
+      "ok": true,
+      "recent": 23
+    },
+    {
+      "name": "Dân trí",
+      "home": "https://dantri.com.vn",
+      "ok": true,
+      "recent": 47
+    },
+    {
+      "name": "VietnamNet",
+      "home": "https://vietnamnet.vn",
+      "ok": true,
+      "recent": 27
+    },
+    {
+      "name": "Báo Điện tử Chính phủ",
+      "home": "https://baochinhphu.vn",
+      "ok": true,
+      "recent": 20
+    },
+    {
+      "name": "Nhân Dân",
+      "home": "https://nhandan.vn",
+      "ok": true,
+      "recent": 40
+    },
+    {
+      "name": "VnEconomy",
+      "home": "https://vneconomy.vn",
+      "ok": true,
+      "recent": 20
+    },
+    {
+      "name": "VietnamPlus (TTXVN)",
+      "home": "https://www.vietnamplus.vn",
+      "ok": true,
+      "recent": 50
+    },
+    {
+      "name": "VTV",
+      "home": "https://vtv.vn",
+      "ok": true,
+      "recent": 29
+    },
+    {
+      "name": "Tiền Phong",
+      "home": "https://tienphong.vn",
+      "ok": true,
+      "recent": 30
+    },
+    {
+      "name": "Tin nhanh Chứng khoán",
+      "home": "https://www.tinnhanhchungkhoan.vn",
+      "ok": true,
+      "recent": 50
+    }
+  ]
+}
