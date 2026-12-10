@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T22:14:00+07:00",
+  "ai": {
+    "enabled": true,
+    "model": "Qwen/Qwen3.5-122B-A10B-FP8",
+    "usage": {
+      "prompt_tokens": 20256,
+      "completion_tokens": 8865,
+      "total_tokens": 29121
+    },
+    "error": null
+  },
+  "overview": "Thị trường tài chính sáng 10/12 chịu ảnh hưởng lớn từ quyết định tăng lãi suất của Fed, khiến giá vàng thế giới biến động mạnh quanh mức 3.771 USD/ounce. Trong nước, VN-Index đảo chiều tăng nhẹ 0,05 điểm nhưng thanh khoản giảm sâu, trong khi giá vàng SJC đi ngang ở mức 136,5 triệu đồng/lượng. Dữ liệu vĩ mô cho thấy xuất nhập khẩu 11 tháng đạt 1,14 nghìn tỷ USD và giải ngân vốn đầu tư công đạt 85% kế hoạch.",
+  "highlights": [
+    "Fed tăng lãi suất 0,25 điểm phần trăm lên 4-4,25% và dự báo tăng thêm trong năm 2027.",
+    "VN-Index đóng cửa tăng nhẹ 0,05 điểm, thanh khoản giảm hơn 32% so với phiên trước.",
+    "Xuất nhập khẩu 11 tháng đạt 1,14 nghìn tỷ USD, nhập siêu 7,81 tỷ USD.",
+    "Giá xăng E5RON92 tăng 84 đồng/lít, dầu diesel giảm gần 1.000 đồng/lít.",
+    "Giải ngân vốn đầu tư công đạt 823.016,8 tỷ đồng, tương đương 85% kế hoạch."
+  ],
+  "gold_outlook": "Giá vàng thế giới giao dịch quanh mức 3.771 USD/ounce, giảm 0,16% so với phiên trước. Trong nước, vàng SJC niêm yết bán ra 136,5 triệu đồng/lượng, chênh lệch với thế giới khoảng 18 triệu đồng/lượng. Biến động lãi suất Fed và tỷ giá có thể tiếp tục tác động đến giá vàng trong thời gian tới.",
+  "watchlist": [
+    "Diễn biến lãi suất Fed và tác động đến tỷ giá USD/VND trong nước.",
+    "Dòng tiền chứng khoán trong bối cảnh thanh khoản thị trường thấp.",
+    "Triển khai Nghị định hỗ trợ lãi suất 2% cho các dự án xanh.",
+    "Tiến độ giải ngân vốn đầu tư công cuối năm 2026."
+  ],
+  "items": [
+    {
+      "id": "c01",
+      "category": "quoc-te",
+      "headline": "Fed tăng lãi suất 0,25 điểm phần trăm, dự báo tăng thêm trong 2027",
+      "summary": "Cục Dự trữ Liên bang Mỹ quyết định tăng lãi suất thêm 25 điểm cơ bản, đưa biên độ mục tiêu lên 4-4,25%. Fed phát tín hiệu có thể tăng thêm 0,5 điểm phần trăm trong năm 2027, khiến giá vàng thế giới biến động mạnh.",
+      "key_figures": [
+        "Lãi suất mục tiêu 4-4,25%",
+        "Vàng thế giới 3.832 USD/ounce"
+      ],
+      "impact": "Quyết định này có thể gây áp lực lên tỷ giá và thị trường tài chính trong nước trong ngắn hạn.",
+      "ai": true,
+      "original_title": "Fed tăng lãi suất, giá vàng chao đảo: Triển vọng 2027 ra sao?",
+      "source": {
+        "name": "VietnamNet",
+        "url": "https://vietnamnet.vn/fed-tang-lai-suat-gia-vang-chao-dao-trien-vong-2027-ra-sao-2583683.html",
+        "published": "2026-12-10T10:49+07:00"
+      },
+      "also": [
+        {
+          "name": "VTV",
+          "url": "https://vtv.vn/fed-tang-lai-suat-100261210072934517.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/fed-tang-lai-suat-5154410.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": "c20",
+      "category": "chung-khoan",
+      "headline": "VN-Index đảo chiều cuối phiên, đóng cửa tăng nhẹ 0,05 điểm",
+      "summary": "Áp lực bán chiếm ưu thế phần lớn thời gian nhưng lực cầu cuối phiên giúp VN-Index lấy lại mốc tham chiếu. Thanh khoản trên sàn HoSE giảm hơn 32% so với phiên trước.",
+      "key_figures": [
+        "VN-Index 1.672,03 điểm",
+        "Thanh khoản 9.761 tỷ đồng"
+      ],
+      "impact": "Tâm lý thận trọng của nhà đầu tư có thể tiếp tục ảnh hưởng đến dòng tiền trong phiên giao dịch tới.",
+      "ai": true,
+      "original_title": "VN-Index đảo chiều cuối phiên, cổ phiếu công nghệ và thép khởi sắc",
+      "source": {
+        "name": "VietnamPlus (TTXVN)",
+        "url": "https://www.vietnamplus.vn/vn-index-dao-chieu-cuoi-phien-co-phieu-cong-nghe-va-thep-khoi-sac-post1153801.vnp",
+        "published": "2026-12-10T16:40+07:00"
+      },
+      "also": [],
+      "rank": 2
+    },
+    {
+      "id": "c10",
+      "category": "vang",
+      "headline": "Giá vàng SJC đi ngang, niêm yết 136,5 triệu đồng/lượng",
+      "summary": "Giá vàng trong nước không biến động trong phiên sáng 10/12, trong khi thế giới dao động quanh 3.749 USD/ounce. Chênh lệch giữa giá vàng trong nước và thế giới vào mức khoảng 18 triệu đồng/lượng.",
+      "key_figures": [
+        "SJC bán ra 136,5 triệu đồng/lượng",
+        "Chênh lệch 18 triệu đồng/lượng"
+      ],
+      "impact": "Chênh lệch giá cao có thể ảnh hưởng đến quyết định mua bán của nhà đầu tư cá nhân.",
+      "ai": true,
+      "original_title": "Giá vàng trong nước đi ngang, SJC duy trì ở ngưỡng 136,5 triệu đồng mỗi lượng",
+      "source": {
+        "name": "VietnamPlus (TTXVN)",
+        "url": "https://www.vietnamplus.vn/gia-vang-trong-nuoc-di-ngang-sjc-duy-tri-o-nguong-1365-trieu-dong-moi-luong-post1153656.vnp",
+        "published": "2026-12-10T09:51+07:00"
+      },
+      "also": [],
+      "rank": 3
+    },
+    {
+      "id": "c21",
+      "category": "vi-mo",
+      "headline": "Xuất nhập khẩu 11 tháng đạt 1,14 nghìn tỷ USD, nhập siêu 7,81 tỷ USD",
+      "summary": "Tổng trị giá xuất nhập khẩu hàng hóa trong 11 tháng tăng 35,2% so với cùng kỳ năm trước. Nhập khẩu tăng 39,5%, xuất khẩu tăng 31% và cán cân thương mại ghi nhận mức nhập siêu.",
+      "key_figures": [
+        "1,14 nghìn tỷ USD",
+        "Nhập siêu 7,81 tỷ USD"
+      ],
+      "impact": "Tăng trưởng thương mại hỗ trợ GDP nhưng tình trạng nhập siêu cần được theo dõi sát sao.",
+      "ai": true,
+      "original_title": "Xuất nhập khẩu vượt 1,1 nghìn tỷ USD sau 11 tháng",
+      "source": {
+        "name": "Nhân Dân",
+        "url": "https://nhandan.vn/xuat-nhap-khau-vuot-11-nghin-ty-usd-sau-11-thang-post1009264.html",
+        "published": "2026-12-10T21:11+07:00"
+      },
+      "also": [],
+      "rank": 4
+    },
+    {
+      "id": "c22",
+      "category": "vi-mo",
+      "headline": "Giải ngân vốn đầu tư công đạt 85% kế hoạch năm 2026",
+      "summary": "Bộ Tài chính báo cáo số giải ngân vốn đầu tư công từ đầu năm đến 03/12 là 823.016,8 tỷ đồng. Vốn kế hoạch đầu tư công nguồn ngân sách nhà nước năm 2026 là 1.105.017,4 tỷ đồng.",
+      "key_figures": [
+        "85% kế hoạch",
+        "823.016,8 tỷ đồng"
+      ],
+      "impact": "Đẩy nhanh giải ngân có thể thúc đẩy tăng trưởng kinh tế trong những tháng cuối năm.",
+      "ai": true,
+      "original_title": "Giải ngân vốn đầu tư công đạt 85% kế hoạch",
+      "source": {
+        "name": "Báo Điện tử Chính phủ",
+        "url": "https://baochinhphu.vn/giai-ngan-von-dau-tu-cong-dat-85-ke-hoach-102261210110644807.htm",
+        "published": "2026-12-10T11:06+07:00"
+      },
+      "also": [
+        {
+          "name": "VTV",
+          "url": "https://vtv.vn/hon-820000-ty-dong-von-dau-tu-cong-da-duoc-giai-ngan-10026121014422515.htm"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "c26",
+      "category": "hang-hoa",
+      "headline": "Giá xăng tăng nhẹ, dầu diesel giảm gần 1.000 đồng/lít",
+      "summary": "Liên Bộ Công Thương - Tài chính điều chỉnh giá xăng E5RON92 tăng 84 đồng/lít, xăng E10RON95-III tăng 151 đồng/lít. Dầu diesel giảm 982 đồng/lít, xuống còn tối đa 23.805 đồng/lít.",
+      "key_figures": [
+        "Xăng E5RON92 17.928 đồng/lít",
+        "Dầu diesel 23.805 đồng/lít"
+      ],
+      "impact": "Biến động giá nhiên liệu tác động trực tiếp đến chi phí vận tải và lạm phát cơ bản.",
+      "ai": true,
+      "original_title": "Giá xăng tăng nhẹ, dầu diesel giảm gần 1.000 đồng/lít",
+      "source": {
+        "name": "Tiền Phong",
+        "url": "https://tienphong.vn/gia-xang-tang-nhe-dau-diesel-giam-gan-1000-donglit-post1901866.tpo",
+        "published": "2026-12-10T15:02+07:00"
+      },
+      "also": [
+        {
+          "name": "Báo Điện tử Chính phủ",
+          "url": "https://baochinhphu.vn/gia-xang-tang-nhe-dau-diesel-giam-gan-1000-dong-lit-1022612101444258.htm"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/gia-xang-tang-nhe-dau-diesel-tiep-tuc-giam-gan-1000-dong-lit-10026121015024552.htm"
+        },
+        {
+          "name": "VietnamNet",
+          "url": "https://vietnamnet.vn/xang-tang-gia-dau-diesel-giam-gan-1-000-dong-lit-2583720.html"
+        },
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/kinh-doanh/gia-xang-tang-sau-7-phien-giam-dau-diesel-giam-gan-1000-donglit-20261210134741040.htm"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": "c08",
+      "category": "tien-te",
+      "headline": "Lãi suất huy động thực tế neo cao, áp lực vốn ngân hàng kéo dài sang 2027",
+      "summary": "SHS Research dự báo lãi suất nhiều khả năng đi ngang trong nửa đầu năm 2027. Lãi suất huy động niêm yết giảm nhưng mức chào thực tế vẫn quanh 8,5-9%/năm.",
+      "key_figures": [
+        "Niêm yết 5,6%/năm",
+        "Thực tế 8,5-9%/năm"
+      ],
+      "impact": "Lãi suất khó giảm sâu có thể hạn chế chi phí vay cho doanh nghiệp trong ngắn hạn.",
+      "ai": true,
+      "original_title": "SHS Research: Lãi suất huy động thực tế neo cao, áp lực vốn ngân hàng kéo dài sang 2027",
+      "source": {
+        "name": "Tin nhanh Chứng khoán",
+        "url": "https://www.tinnhanhchungkhoan.vn/shs-research-lai-suat-huy-dong-thuc-te-neo-cao-ap-luc-von-ngan-hang-keo-dai-sang-2027-post402897.html",
+        "published": "2026-12-10T11:14+07:00"
+      },
+      "also": [],
+      "rank": 7
+    },
+    {
+      "id": "c16",
+      "category": "vi-mo",
+      "headline": "Dự thảo Nghị định hỗ trợ lãi suất 2% cho dự án xanh, ESG",
+      "summary": "Ngân hàng Nhà nước đã hoàn thiện dự thảo nghị định hỗ trợ lãi suất 2%/năm đối với các dự án xanh, tuần hoàn và áp dụng tiêu chuẩn ESG. Đơn vị này đang phối hợp rà soát cơ chế bảo lãnh tín dụng.",
+      "key_figures": [
+        "Hỗ trợ lãi suất 2%/năm"
+      ],
+      "impact": "Chính sách có thể thúc đẩy dòng vốn vào các dự án phát triển bền vững và chuyển đổi xanh.",
+      "ai": true,
+      "original_title": "Đã hoàn thiện dự thảo Nghị định hỗ trợ lãi suất 2%/năm với dự án xanh, ESG",
+      "source": {
+        "name": "Dân trí",
+        "url": "https://dantri.com.vn/kinh-doanh/da-hoan-thien-du-thao-nghi-dinh-ho-tro-lai-suat-2nam-voi-du-an-xanh-esg-20261209175419461.htm",
+        "published": "2026-12-09T23:47+07:00"
+      },
+      "also": [],
+      "rank": 8
+    },
+    {
+      "id": "c28",
+      "category": "doanh-nghiep",
+      "headline": "Becamex IDC phát hành thêm 144,9 triệu cổ phiếu trả cổ tức",
+      "summary": "Becamex IDC thông qua phương án phát hành cổ phiếu trả cổ tức năm 2025 tỷ lệ 14%. Nếu hoàn thành, vốn điều lệ dự kiến tăng từ 10.350 tỷ đồng lên 11.799 tỷ đồng.",
+      "key_figures": [
+        "144,9 triệu cổ phiếu",
+        "Tỷ lệ 14%"
+      ],
+      "impact": "Việc phát hành thêm cổ phiếu có thể làm loãng vốn nhưng thể hiện cam kết chia sẻ lợi nhuận với cổ đông.",
+      "ai": true,
+      "original_title": "Becamex IDC (BCM) sắp phát hành thêm 144,9 triệu cổ phiếu để trả cổ tức",
+      "source": {
+        "name": "Tin nhanh Chứng khoán",
+        "url": "https://www.tinnhanhchungkhoan.vn/becamex-idc-bcm-sap-phat-hanh-them-1449-trieu-co-phieu-de-tra-co-tuc-post402992.html",
+        "published": "2026-12-10T21:02+07:00"
+      },
+      "also": [],
+      "rank": 9
+    },
+    {
+      "id": "c32",
+      "category": "quoc-te",
+      "headline": "Trung Quốc đề ra 6 trọng tâm điều hành kinh tế năm 2027",
+      "summary": "Hội nghị Công tác kinh tế Trung ương Trung Quốc xác định định hướng năm 2027, nhấn mạnh mở rộng nhu cầu trong nước và chuyển đổi cơ cấu kinh tế. Hội nghị đánh giá nền kinh tế duy trì đà vận hành ổn định.",
+      "key_figures": [
+        "6 trọng tâm"
+      ],
+      "impact": "Chính sách kinh tế Trung Quốc có thể tác động đến xuất nhập khẩu và chuỗi cung ứng khu vực.",
+      "ai": true,
+      "original_title": "Trung Quốc đề ra 6 trọng tâm điều hành kinh tế năm 2027",
+      "source": {
+        "name": "VietnamPlus (TTXVN)",
+        "url": "https://www.vietnamplus.vn/trung-quoc-de-ra-6-trong-tam-dieu-hanh-kinh-te-nam-2027-post1153854.vnp",
+        "published": "2026-12-10T20:23+07:00"
+      },
+      "also": [],
+      "rank": 10
+    }
+  ],
+  "market": {
+    "fetched_at": "2026-12-10T22:14:10+07:00",
+    "errors": [
+      "gold_domestic: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "gold_domestic": null,
+    "gold_world": {
+      "source": "Yahoo Finance (COMEX)",
+      "url": "https://finance.yahoo.com/quote/GC=F",
+      "label": "Vàng tương lai COMEX (GC=F)",
+      "price": 3771.0,
+      "updated": "2026-12-10T15:04:32+00:00",
+      "change": -6.1,
+      "change_pct": -0.16
+    },
+    "fx": {
+      "source": "Vietcombank",
+      "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+      "updated": "2026-12-10T21:59+07:00",
+      "unit": "đồng",
+      "rows": [
+        {
+          "code": "USD",
+          "buy": 25770.0,
+          "transfer": 25800.0,
+          "sell": 26180.0,
+          "sell_change": 40.0
+        },
+        {
+          "code": "EUR",
+          "buy": 27512.69,
+          "transfer": 27790.6,
+          "sell": 28963.7,
+          "sell_change": 49.87
+        },
+        {
+          "code": "JPY",
+          "buy": 155.33,
+          "transfer": 156.9,
+          "sell": 166.03,
+          "sell_change": 0.29
+        },
+        {
+          "code": "CNY",
+          "buy": 3795.95,
+          "transfer": 3834.29,
+          "sell": 3957.15,
+          "sell_change": 7.62
+        },
+        {
+          "code": "GBP",
+          "buy": 32987.88,
+          "transfer": 33321.09,
+          "sell": 34388.84,
+          "sell_change": 50.25
+        }
+      ]
+    },
+    "derived": {
+      "world_vnd_per_luong": 119027827,
+      "usd_rate_used": 26180.0
+    },
+    "compared_with": "2026-12-09"
+  },
+  "stats": {
+    "articles_total": 1651,
+    "articles_recent": 404,
+    "window_hours": 24,
+    "candidates": 36
+  },
+  "sources": [
+    {
+      "name": "VnExpress",
+      "home": "https://vnexpress.net",
+      "ok": true,
+      "recent": 24
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "home": "https://tuoitre.vn",
+      "ok": true,
+      "recent": 50
+    },
+    {
+      "name": "Thanh Niên",
+      "home": "https://thanhnien.vn",
+      "ok": true,
+      "recent": 33
+    },
+    {
+      "name": "Dân trí",
+      "home": "https://dantri.com.vn",
+      "ok": true,
+      "recent": 30
+    },
+    {
+      "name": "VietnamNet",
+      "home": "https://vietnamnet.vn",
+      "ok": true,
+      "recent": 29
+    },
+    {
+      "name": "Báo Điện tử Chính phủ",
+      "home": "https://baochinhphu.vn",
+      "ok": true,
+      "recent": 13
+    },
+    {
+      "name": "Nhân Dân",
+      "home": "https://nhandan.vn",
+      "ok": true,
+      "recent": 42
+    },
+    {
+      "name": "VnEconomy",
+      "home": "https://vneconomy.vn",
+      "ok": true,
+      "recent": 21
+    },
+    {
+      "name": "VietnamPlus (TTXVN)",
+      "home": "https://www.vietnamplus.vn",
+      "ok": true,
+      "recent": 50
+    },
+    {
+      "name": "VTV",
+      "home": "https://vtv.vn",
+      "ok": true,
+      "recent": 25
+    },
+    {
+      "name": "Tiền Phong",
+      "home": "https://tienphong.vn",
+      "ok": true,
+      "recent": 37
+    },
+    {
+      "name": "Tin nhanh Chứng khoán",
+      "home": "https://www.tinnhanhchungkhoan.vn",
+      "ok": true,
+      "recent": 50
+    }
+  ]
+}
