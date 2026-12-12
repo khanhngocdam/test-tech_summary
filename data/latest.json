@@ -1,263 +1,238 @@
 {
   "schema": 1,
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T23:16:02+07:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T22:30:20+07:00",
   "ai": {
     "enabled": true,
     "model": "Qwen/Qwen3.5-122B-A10B-FP8",
     "usage": {
-      "prompt_tokens": 19815,
-      "completion_tokens": 12659,
-      "total_tokens": 32474
+      "prompt_tokens": 19595,
+      "completion_tokens": 10331,
+      "total_tokens": 29926
     },
     "error": null
   },
-  "overview": "Thị trường tài chính sáng 11/12 chịu ảnh hưởng lớn từ quyết định tăng lãi suất của Fed và số liệu lạm phát Mỹ. Giá vàng thế giới giảm 1,83% xuống 3.701,9 USD/ounce, trong khi tỷ giá Vietcombank bán ra 26.250 đồng/USD. Thị trường chứng khoán tuần qua ghi nhận sự phục hồi nhẹ nhưng khối ngoại vẫn bán ròng mạnh.",
+  "overview": "Thị trường tài chính sáng nay ghi nhận giá vàng trong nước bật tăng trở lại lên 136 triệu đồng/lượng, trong khi dòng tiền gửi dân cư tiếp tục tăng mạnh vượt 11,6 triệu tỷ đồng. Khối ngoại trên sàn HOSE vẫn bán ròng hơn 2.300 tỷ đồng, song các quy định mới về thuế và tài khoản ngân hàng đang được quan tâm. Giá xăng dầu trong nước duy trì ở mức thấp nhờ giá dầu thế giới giảm sâu.",
   "highlights": [
-    "Vàng SJC giảm 1,2 triệu đồng/lượng xuống 131,3-135,3 triệu đồng.",
-    "VN-Index tuần 7-11/12 tăng nhẹ 0,03% lên 1.660,10 điểm.",
-    "Chính phủ yêu cầu các ngân hàng tiếp tục giảm lãi suất cho vay cuối năm.",
-    "Gần 300 cổ phiếu HNX sẽ chuyển sang giao dịch tại HOSE từ ngày 28/12.",
-    "Hải quan khu vực V ghi nhận kim ngạch xuất nhập khẩu vượt 300 tỷ USD."
+    "Giá vàng SJC tăng 700.000 đồng/lượng, lên 136 triệu đồng.",
+    "Tiền gửi dân cư đạt 11,61 triệu tỷ đồng cuối tháng 9.",
+    "Khối ngoại bán ròng 2.327 tỷ đồng trên sàn HOSE tuần qua.",
+    "Gần 300 cổ phiếu HNX sẽ chuyển sang giao dịch tại HoSE từ 28/12.",
+    "Kim ngạch xuất nhập khẩu khu vực V vượt mốc 300 tỷ USD."
   ],
-  "gold_outlook": "Giá vàng miếng SJC trong nước giảm 1,2 triệu đồng/lượng xuống mức 131,3-135,3 triệu đồng. Giá vàng thế giới giảm mạnh gần 200 USD/ounce do áp lực từ lãi suất cao và đồng USD tăng giá. Chênh lệch giữa giá trong nước và thế giới vẫn ở mức cao, khoảng 19-20 triệu đồng/lượng.",
+  "gold_outlook": "Giá vàng thế giới giao dịch quanh 3.731,4 USD/ounce, tăng nhẹ trong phiên cuối tuần. Trong nước, vàng miếng SJC niêm yết bán ra 136 triệu đồng/lượng, tăng 700.000 đồng so với phiên trước. Chênh lệch giữa vàng trong nước và thế giới vẫn ở mức cao, khoảng 17,5 triệu đồng mỗi lượng.",
   "watchlist": [
-    "Diễn biến lãi suất Fed và số liệu lạm phát Mỹ trong thời gian tới.",
-    "Dòng tiền khối ngoại trên thị trường chứng khoán Việt Nam.",
-    "Quy định giao dịch mới đối với cổ phiếu chuyển sàn từ HNX sang HOSE.",
-    "Chính sách điều hành lãi suất của Ngân hàng Nhà nước cuối năm."
+    "Diễn biến lãi suất Fed và chỉ số lạm phát CPI của Mỹ.",
+    "Quy định mới về đóng tài khoản ngân hàng không giao dịch từ 3 năm.",
+    "Tiến độ phê chuẩn hiệp định EVIPA tại các nước thành viên EU.",
+    "Biến động giá xăng dầu trong nước do giá dầu thế giới giảm mạnh."
   ],
   "items": [
     {
-      "id": "c01",
+      "id": "c03",
       "category": "vang",
-      "headline": "Giá vàng trong nước, thế giới giảm mạnh sau Fed tăng lãi suất",
-      "summary": "Giá vàng SJC giảm 1,2 triệu đồng/lượng xuống 131,3-135,3 triệu đồng. Vàng thế giới giảm gần 200 USD/ounce do Fed tăng lãi suất và lo ngại lạm phát.",
+      "headline": "Giá vàng SJC tăng 700.000 đồng/lượng, lên 136 triệu đồng",
+      "summary": "Vàng trong nước tăng 700.000 đồng/lượng, niêm yết 132-136 triệu đồng/lượng. Vàng thế giới hồi phục sau bán tháo, giao dịch quanh 3.730 USD/ounce. Nguyên nhân do giá dầu giảm làm dịu lo ngại lạm phát.",
       "key_figures": [
-        "131,3-135,3 triệu đồng/lượng",
-        "1,2 triệu đồng/lượng",
-        "3.701,9 USD/ounce"
+        "136 triệu đồng/lượng",
+        "3.730 USD/ounce",
+        "700.000 đồng/lượng"
       ],
-      "impact": "Nhà đầu tư có thể thận trọng trước biến động giá do chính sách tiền tệ.",
+      "impact": "Biến động giá có thể ảnh hưởng đến quyết định mua bán của nhà đầu tư cá nhân.",
       "ai": true,
-      "original_title": "Giá vàng ngày 11/12: Trong nước, thế giới đồng loạt giảm mạnh sau khi FED tăng lãi suất",
+      "original_title": "Giá vàng hôm nay ngày 12/12: Dầu thô giảm, giá vàng đồng loạt hồi phục",
       "source": {
-        "name": "Nhân Dân",
-        "url": "https://nhandan.vn/gia-vang-ngay-1112-trong-nuoc-the-gioi-dong-loat-giam-manh-sau-khi-fed-tang-lai-suat-post1009416.html",
-        "published": "2026-12-11T11:20+07:00"
+        "name": "Tin nhanh Chứng khoán",
+        "url": "https://www.tinnhanhchungkhoan.vn/gia-vang-hom-nay-ngay-1212-dau-tho-giam-gia-vang-dong-loat-hoi-phuc-post403070.html",
+        "published": "2026-12-12T10:46+07:00"
       },
-      "also": [
-        {
-          "name": "Dân trí",
-          "url": "https://dantri.com.vn/kinh-doanh/vang-trong-nuoc-the-gioi-dong-loat-giam-manh-20261211093558948.htm"
-        }
-      ],
+      "also": [],
       "rank": 1
     },
     {
-      "id": "c13",
-      "category": "vi-mo",
-      "headline": "Chính phủ yêu cầu tiếp tục giảm mặt bằng lãi suất cho vay cuối năm",
-      "summary": "Ngân hàng Nhà nước yêu cầu các tổ chức tín dụng giảm lãi suất. Phấn đấu giảm 1,5-2 điểm phần trăm lãi suất cho vay.",
+      "id": "c18",
+      "category": "tien-te",
+      "headline": "Tiền gửi dân cư Việt Nam vượt 11,6 triệu tỷ đồng",
+      "summary": "Số liệu NHNN cho thấy tiền gửi dân cư đạt 11,61 triệu tỷ đồng cuối tháng 9, tăng gần 178.000 tỷ đồng so với tháng 8. Lãi suất cao tiếp tục hút dòng tiền nhàn rỗi về ngân hàng.",
       "key_figures": [
-        "0,5 điểm phần trăm",
-        "1,5-2 điểm phần trăm"
+        "11,61 triệu tỷ đồng",
+        "178.000 tỷ đồng"
       ],
-      "impact": "Doanh nghiệp có thể tiếp cận vốn rẻ hơn để phục vụ sản xuất kinh doanh.",
+      "impact": "Dòng tiền nhàn rỗi lớn có thể hỗ trợ thanh khoản ngân hàng nhưng gây áp lực chi phí vốn.",
       "ai": true,
-      "original_title": "Ngân hàng giảm lãi suất, khơi thông dòng vốn cho doanh nghiệp cuối năm",
+      "original_title": "Tiền gửi dân cư vượt 11,6 triệu tỷ đồng, tăng hơn 543.000 tỷ trong quý III",
       "source": {
-        "name": "VietnamPlus (TTXVN)",
-        "url": "https://www.vietnamplus.vn/ngan-hang-giam-lai-suat-khoi-thong-dong-von-cho-doanh-nghiep-cuoi-nam-post1154006.vnp",
-        "published": "2026-12-11T15:50+07:00"
+        "name": "Dân trí",
+        "url": "https://dantri.com.vn/kinh-doanh/tien-gui-dan-cu-vuot-116-trieu-ty-dong-tang-hon-543000-ty-trong-quy-iii-20261212150744244.htm",
+        "published": "2026-12-12T15:36+07:00"
       },
       "also": [],
       "rank": 2
     },
     {
-      "id": "c09",
+      "id": "c17",
       "category": "chung-khoan",
-      "headline": "VN-Index tuần 7-11/12 tăng nhẹ, khối ngoại bán ròng hơn 2.300 tỷ đồng",
-      "summary": "VN-Index tăng 0,03% lên 1.660,10 điểm. Thanh khoản HoSE tăng 14,4% nhưng khối ngoại bán ròng 2.328,9 tỷ đồng.",
+      "headline": "Khối ngoại bán ròng 2.327 tỷ đồng trên sàn HOSE tuần qua",
+      "summary": "Nhà đầu tư nước ngoài bán ròng 2.327,3 tỷ đồng trên HOSE, giảm 27,2% về giá trị so với tuần trước. Cổ phiếu MCH bị bán ròng gần 2.000 tỷ đồng.",
       "key_figures": [
-        "1.660,10 điểm",
-        "2.328,9 tỷ đồng",
-        "72.900 tỷ đồng"
+        "2.327,3 tỷ đồng",
+        "2.000 tỷ đồng"
       ],
-      "impact": "Dòng tiền ngoại rút ròng có thể gây áp lực lên thị trường trong ngắn hạn.",
+      "impact": "Áp lực bán từ khối ngoại có thể tiếp tục gây biến động cho các cổ phiếu vốn hóa lớn.",
       "ai": true,
-      "original_title": "[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng",
+      "original_title": "Giao dịch khối ngoại tuần 7-11/12: Một cổ phiếu bị bán ròng gần 2.000 tỷ đồng",
       "source": {
-        "name": "Nhân Dân",
-        "url": "https://nhandan.vn/infographic-chung-khoan-tuan-7-1112-vn-index-di-ngang-quanh-1660-diem-khoi-ngoai-ban-rong-hon-2300-ty-dong-post1009573.html",
-        "published": "2026-12-11T20:27+07:00"
+        "name": "Tin nhanh Chứng khoán",
+        "url": "https://www.tinnhanhchungkhoan.vn/giao-dich-khoi-ngoai-tuan-7-1112-mot-co-phieu-bi-ban-rong-gan-2000-ty-dong-post403069.html",
+        "published": "2026-12-12T10:46+07:00"
       },
       "also": [],
       "rank": 3
     },
     {
-      "id": "c18",
-      "category": "doanh-nghiep",
-      "headline": "Ngân hàng Nhà nước chấp thuận SHB nâng vốn điều lệ lên 53.228 tỷ đồng",
-      "summary": "SHB hoàn tất 3 đợt phát hành cổ phiếu. Vốn điều lệ tăng từ 45.942 tỷ lên 53.228 tỷ đồng.",
+      "id": "c35",
+      "category": "hang-hoa",
+      "headline": "Giá xăng E5 dưới 18.000 đồng/lít sau điều chỉnh",
+      "summary": "Giá dầu thế giới giảm mạnh, xăng E5 RON92 trong nước vẫn dưới 18.000 đồng/lít. Giá dầu Brent giảm 6% xuống 84,77 USD/thùng do triển vọng dư cung.",
       "key_figures": [
-        "53.228 tỷ đồng",
-        "45.942 tỷ đồng",
-        "750 triệu cổ phiếu"
+        "18.000 đồng/lít",
+        "84,77 USD/thùng",
+        "6%"
       ],
-      "impact": "Việc tăng vốn giúp SHB củng cố vị thế trong hệ thống ngân hàng.",
+      "impact": "Giá năng lượng giảm có thể hỗ trợ lạm phát và chi phí vận tải trong ngắn hạn.",
       "ai": true,
-      "original_title": "Ngân hàng Nhà nước chấp thuận cho SHB nâng vốn điều lệ lên 53.228 tỷ đồng",
+      "original_title": "Giá xăng dầu hôm nay 12/12: Thế giới giảm mạnh, xăng E5 dưới 18.000 đồng/lít",
       "source": {
         "name": "VietnamNet",
-        "url": "https://vietnamnet.vn/nhnn-chap-thuan-cho-shb-nang-von-dieu-le-len-53-228-ty-dong-2584137.html",
-        "published": "2026-12-11T10:58+07:00"
+        "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-12-12-the-gioi-giam-xang-18-000-dong-lit-2584430.html",
+        "published": "2026-12-12T09:07+07:00"
       },
-      "also": [
-        {
-          "name": "VietnamPlus (TTXVN)",
-          "url": "https://www.vietnamplus.vn/ngan-hang-shb-chinh-thuc-nang-von-dieu-le-len-53228-ty-dong-post1153954.vnp"
-        },
-        {
-          "name": "Tin nhanh Chứng khoán",
-          "url": "https://www.tinnhanhchungkhoan.vn/shb-chinh-thuc-nang-von-dieu-le-len-53228-ty-dong-post403010.html"
-        },
-        {
-          "name": "VTV",
-          "url": "https://vtv.vn/shb-nang-von-dieu-le-len-53228-ty-dong-100261211150958641.htm"
-        }
-      ],
+      "also": [],
       "rank": 4
     },
     {
-      "id": "c08",
+      "id": "c28",
       "category": "vi-mo",
-      "headline": "Fed tăng lãi suất thêm 25 điểm cơ bản, phát tín hiệu thắt chặt năm 2027",
-      "summary": "Fed đưa lãi suất điều hành lên 4-4,25%. Dự báo có thể tăng thêm 50 điểm cơ bản trong năm 2027.",
+      "headline": "Miễn nộp hồ sơ khai thuế cho nhóm 03 và 06",
+      "summary": "Bộ Tài chính đề xuất miễn nộp hồ sơ khai thuế cho doanh nghiệp ngừng hoạt động hoặc không hoạt động tại địa chỉ đăng ký. Dự kiến tiết kiệm gần 3.256 tỷ đồng chi phí kê khai.",
       "key_figures": [
-        "25 điểm cơ bản",
-        "4 - 4,25%",
-        "50 điểm cơ bản"
+        "3.256 tỷ đồng"
       ],
-      "impact": "Lãi suất cao có thể hạn chế dư địa điều hành của Ngân hàng Nhà nước.",
+      "impact": "Chính sách giúp giảm chi phí kê khai và tháo gỡ vướng mắc cho doanh nghiệp đã ngừng hoạt động.",
       "ai": true,
-      "original_title": "Fed tăng lãi suất, chứng khoán thêm áp lực",
+      "original_title": "Miễn nộp hồ sơ khai thuế cho nhóm 03 và 06, tiết kiệm hàng ngàn tỉ",
       "source": {
-        "name": "Tin nhanh Chứng khoán",
-        "url": "https://www.tinnhanhchungkhoan.vn/fed-tang-lai-suat-chung-khoan-them-ap-luc-post402991.html",
-        "published": "2026-12-11T09:17+07:00"
+        "name": "Thanh Niên",
+        "url": "https://thanhnien.vn/mien-nop-ho-so-khai-thue-cho-nhom-03-va-06-tiet-kiem-hang-ngan-ti-185261212183254531.htm",
+        "published": "2026-12-12T21:03+07:00"
       },
       "also": [],
       "rank": 5
     },
     {
-      "id": "c10",
-      "category": "chung-khoan",
-      "headline": "Khối ngoại bán ròng hơn 520 tỷ đồng cổ phiếu HDB trong phiên 11/12",
-      "summary": "Nhà đầu tư nước ngoài bán ròng 734,2 tỷ đồng trên HoSE. Cổ phiếu HDB bị bán ròng hơn 520 tỷ đồng.",
+      "id": "c27",
+      "category": "tien-te",
+      "headline": "Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm",
+      "summary": "Chính phủ ban hành Nghị định 436 cho phép ngân hàng đóng tài khoản thanh toán không phát sinh giao dịch từ 3 năm. Quy định nhằm hạn chế rủi ro lừa đảo trực tuyến.",
       "key_figures": [
-        "520,8 tỷ đồng",
-        "734,2 tỷ đồng",
-        "25,6 triệu đơn vị"
+        "3 năm"
       ],
-      "impact": "Áp lực bán từ khối ngoại có thể ảnh hưởng đến nhóm ngân hàng.",
+      "impact": "Người dân cần rà soát tài khoản để tránh bị đóng, ảnh hưởng đến giao dịch thanh toán.",
       "ai": true,
-      "original_title": "Khối ngoại bán ròng hơn 520 tỷ đồng một cổ phiếu ngân hàng trong phiên 11/12",
+      "original_title": "Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm",
       "source": {
-        "name": "Tin nhanh Chứng khoán",
-        "url": "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-ban-rong-hon-520-ty-dong-mot-co-phieu-ngan-hang-trong-phien-1112-post403044.html",
-        "published": "2026-12-11T17:05+07:00"
+        "name": "VTV",
+        "url": "https://vtv.vn/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-100261211222343603.htm",
+        "published": "2026-12-12T07:36+07:00"
       },
-      "also": [],
+      "also": [
+        {
+          "name": "Tin nhanh Chứng khoán",
+          "url": "https://www.tinnhanhchungkhoan.vn/tu-132027-ngan-hang-duoc-don-phuong-dong-tai-khoan-3-nam-khong-giao-dich-post403060.html"
+        }
+      ],
       "rank": 6
     },
     {
-      "id": "c24",
+      "id": "c23",
       "category": "chung-khoan",
-      "headline": "Gần 300 cổ phiếu HNX chuyển sang HOSE từ ngày 28/12",
-      "summary": "Các cổ phiếu niêm yết trên HNX sẽ chuyển sang HOSE. Biên độ dao động giá sẽ thu hẹp từ ±10% xuống ±7%.",
+      "headline": "Gần 300 cổ phiếu HNX chuyển sang HoSE từ 28/12",
+      "summary": "Sở Giao dịch Chứng khoán TPHCM công bố quy định giao dịch cho cổ phiếu chuyển sàn từ HNX. Biên độ dao động giá sẽ thu hẹp từ ±10% xuống ±7% ngay từ phiên đầu tiên.",
       "key_figures": [
         "300 cổ phiếu",
-        "28/12/2026",
+        "28/12",
         "±7%"
       ],
-      "impact": "Nhà đầu tư cần lưu ý thay đổi quy định giao dịch khi cổ phiếu chuyển sàn.",
+      "impact": "Nhà đầu tư cần lưu ý thay đổi về biên độ giá và phương thức khớp lệnh khi cổ phiếu chuyển sàn.",
       "ai": true,
-      "original_title": "Hoàn thiện cấu trúc thị trường chứng khoán",
+      "original_title": "Gần 300 cổ phiếu HNX sang HoSE từ 28/12: Những thay đổi nhà đầu tư cần biết",
       "source": {
-        "name": "Nhân Dân",
-        "url": "https://nhandan.vn/hoan-thien-cau-truc-thi-truong-chung-khoan-post1009603.html",
-        "published": "2026-12-11T22:17+07:00"
+        "name": "Dân trí",
+        "url": "https://dantri.com.vn/kinh-doanh/gan-300-co-phieu-hnx-sang-hose-tu-2812-nhung-thay-doi-nha-dau-tu-can-biet-20261211213749278.htm",
+        "published": "2026-12-12T06:04+07:00"
       },
       "also": [],
       "rank": 7
     },
     {
-      "id": "c20",
-      "category": "tien-te",
-      "headline": "Giá USD tự do bất ngờ thấp hơn trong ngân hàng ngày 11/12",
-      "summary": "Giá USD bán ra tại ngân hàng tăng 120 đồng lên 26.250 đồng. Thị trường tự do chào bán thấp hơn.",
+      "id": "c14",
+      "category": "vi-mo",
+      "headline": "Kim ngạch xuất nhập khẩu khu vực V vượt 300 tỷ USD",
+      "summary": "Chi cục Hải quan khu vực V công bố kim ngạch xuất nhập khẩu đạt 300,7 tỷ USD, tăng 36% so với cùng kỳ. Bắc Ninh và Thái Nguyên là động lực tăng trưởng chính.",
       "key_figures": [
-        "26.250 đồng/USD",
-        "120 đồng",
-        "26.200 đồng"
+        "300,7 tỷ USD",
+        "36%"
       ],
-      "impact": "Chênh lệch giá có thể ảnh hưởng đến tâm lý mua bán ngoại tệ của người dân.",
+      "impact": "Kết quả này phản ánh sức bật của sản xuất công nghiệp và chuỗi cung ứng toàn cầu tại hai địa phương.",
       "ai": true,
-      "original_title": "Giá USD tự do bất ngờ thấp hơn trong ngân hàng",
+      "original_title": "Chi cục Hải quan khu vực V: Kim ngạch xuất nhập khẩu vượt 300 tỷ USD",
       "source": {
-        "name": "Dân trí",
-        "url": "https://dantri.com.vn/kinh-doanh/gia-usd-tu-do-bat-ngo-thap-hon-trong-ngan-hang-20261211165541117.htm",
-        "published": "2026-12-11T17:22+07:00"
+        "name": "Tiền Phong",
+        "url": "https://tienphong.vn/chi-cuc-hai-quan-khu-vuc-v-kim-ngach-xuat-nhap-khau-vuot-300-ty-usd-post1902347.tpo",
+        "published": "2026-12-12T12:00+07:00"
       },
       "also": [],
       "rank": 8
     },
     {
-      "id": "c22",
-      "category": "vi-mo",
-      "headline": "Hải quan khu vực V lần đầu ghi nhận kim ngạch xuất nhập khẩu vượt 300 tỷ USD",
-      "summary": "Kim ngạch xuất nhập khẩu đạt 300,76 tỷ USD, tăng 36% so cùng kỳ. Số thu ngân sách đạt 20.135 tỷ đồng.",
+      "id": "c13",
+      "category": "quoc-te",
+      "headline": "Quốc hội Pháp thông qua hiệp định đầu tư Việt Nam-EU",
+      "summary": "Hạ viện Pháp thông qua dự luật phê chuẩn EVIPA, bước tiến quan trọng sau khi Thượng viện đã thông qua. Hiệp định cần 27 nước EU phê chuẩn để có hiệu lực.",
       "key_figures": [
-        "300,76 tỷ USD",
-        "36%",
-        "20.135 tỷ đồng"
+        "27 quốc gia"
       ],
-      "impact": "Tăng trưởng xuất nhập khẩu góp phần tích cực vào kim ngạch thương mại quốc gia.",
+      "impact": "EVIPA có thể thúc đẩy thu hút dòng vốn đầu tư dài hạn và quy mô lớn vào Việt Nam.",
       "ai": true,
-      "original_title": "Hải quan khu vực V lần đầu ghi nhận kim ngạch xuất nhập khẩu vượt 300 tỷ USD",
+      "original_title": "[Video] EVIPA: Quốc hội Pháp bật đèn xanh, hiệp định chưa có hiệu lực",
       "source": {
         "name": "Nhân Dân",
-        "url": "https://nhandan.vn/hai-quan-khu-vuc-v-lan-dau-ghi-nhan-kim-ngach-xuat-nhap-khau-vuot-300-ty-usd-post1009591.html",
-        "published": "2026-12-11T21:01+07:00"
+        "url": "https://nhandan.vn/video-evipa-quoc-hoi-phap-bat-den-xanh-hiep-dinh-chua-co-hieu-luc-post1009653.html",
+        "published": "2026-12-12T12:14+07:00"
       },
       "also": [],
       "rank": 9
     },
     {
-      "id": "c35",
-      "category": "hang-hoa",
-      "headline": "Giá xăng dầu hôm nay 11/12: Dầu diesel dưới 24.000 đồng/lít",
-      "summary": "Giá dầu diesel giảm 982 đồng/lít. Giá dầu thế giới biến động trái chiều, Brent tăng, WTI giảm.",
-      "key_figures": [
-        "dưới 24.000 đồng/lít",
-        "982 đồng/lít",
-        "90,18 USD/thùng"
-      ],
-      "impact": "Biến động giá dầu có thể tác động đến chi phí vận tải và lạm phát.",
+      "id": "c08",
+      "category": "tien-te",
+      "headline": "TPBank đề xuất nhận tiền gửi từ ngân quỹ nhà nước",
+      "summary": "TPBank đề xuất mở rộng đối tượng ngân hàng nhận tiền gửi có kỳ hạn từ nguồn ngân quỹ nhà nước nhàn rỗi. Một số ngân hàng vốn nhà nước đề nghị duy trì tiêu chí chặt chẽ.",
+      "key_figures": [],
+      "impact": "Việc mở rộng đối tượng có thể tăng tính cạnh tranh nhưng cần đảm bảo an toàn nguồn tiền.",
       "ai": true,
-      "original_title": "Giá xăng dầu hôm nay 11/12: Thế giới trái chiều, dầu diesel dưới 24.000 đồng/lít",
+      "original_title": "Đề xuất ngân hàng tư nhân được nhận tiền gửi của Kho bạc Nhà nước",
       "source": {
-        "name": "VietnamNet",
-        "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-11-12-dau-diesel-duoi-24-000-dong-lit-2584066.html",
-        "published": "2026-12-11T08:05+07:00"
+        "name": "Tiền Phong",
+        "url": "https://tienphong.vn/de-xuat-ngan-hang-tu-nhan-duoc-nhan-tien-gui-cua-kho-bac-nha-nuoc-post1902307.tpo",
+        "published": "2026-12-12T14:01+07:00"
       },
       "also": [],
       "rank": 10
     }
   ],
   "market": {
-    "fetched_at": "2026-12-11T23:16:14+07:00",
+    "fetched_at": "2026-12-12T22:31:01+07:00",
     "errors": [
       "gold_domestic: HTTPError: HTTP Error 403: Forbidden"
     ],
@@ -266,15 +241,15 @@
       "source": "gold-api.com",
       "url": "https://gold-api.com",
       "label": "Vàng giao ngay (XAU/USD)",
-      "price": 3701.889893,
-      "updated": "2026-12-11T16:15:55Z",
-      "change": -69.11,
-      "change_pct": -1.83
+      "price": 3731.419922,
+      "updated": "2026-12-12T15:30:57Z",
+      "change": 29.53,
+      "change_pct": 0.8
     },
     "fx": {
       "source": "Vietcombank",
       "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
-      "updated": "2026-12-11T23:12+07:00",
+      "updated": "2026-12-12T22:20+07:00",
       "unit": "đồng",
       "rows": [
         {
@@ -282,47 +257,47 @@
           "buy": 25840.0,
           "transfer": 25870.0,
           "sell": 26250.0,
-          "sell_change": 70.0
+          "sell_change": 0.0
         },
         {
           "code": "EUR",
           "buy": 27485.28,
           "transfer": 27762.91,
           "sell": 28934.72,
-          "sell_change": -28.98
+          "sell_change": 0.0
         },
         {
           "code": "JPY",
           "buy": 155.83,
           "transfer": 157.4,
           "sell": 166.56,
-          "sell_change": 0.53
+          "sell_change": 0.0
         },
         {
           "code": "CNY",
           "buy": 3803.44,
           "transfer": 3841.86,
           "sell": 3964.95,
-          "sell_change": 7.8
+          "sell_change": 0.0
         },
         {
           "code": "GBP",
           "buy": 32876.2,
           "transfer": 33208.28,
           "sell": 34272.26,
-          "sell_change": -116.58
+          "sell_change": 0.0
         }
       ]
     },
     "derived": {
-      "world_vnd_per_luong": 117158859,
+      "world_vnd_per_luong": 118093437,
       "usd_rate_used": 26250.0
     },
-    "compared_with": "2026-12-10"
+    "compared_with": "2026-12-11"
   },
   "stats": {
-    "articles_total": 1649,
-    "articles_recent": 394,
+    "articles_total": 1588,
+    "articles_recent": 221,
     "window_hours": 24,
     "candidates": 36
   },
@@ -330,74 +305,74 @@
     {
       "name": "VnExpress",
       "home": "https://vnexpress.net",
-      "ok": true,
-      "recent": 23
+      "ok": false,
+      "recent": 0
     },
     {
       "name": "Tuổi Trẻ",
       "home": "https://tuoitre.vn",
       "ok": true,
-      "recent": 40
+      "recent": 30
     },
     {
       "name": "Thanh Niên",
       "home": "https://thanhnien.vn",
       "ok": true,
-      "recent": 30
+      "recent": 18
     },
     {
       "name": "Dân trí",
       "home": "https://dantri.com.vn",
       "ok": true,
-      "recent": 39
+      "recent": 24
     },
     {
       "name": "VietnamNet",
       "home": "https://vietnamnet.vn",
       "ok": true,
-      "recent": 35
+      "recent": 21
     },
     {
       "name": "Báo Điện tử Chính phủ",
       "home": "https://baochinhphu.vn",
       "ok": true,
-      "recent": 12
+      "recent": 7
     },
     {
       "name": "Nhân Dân",
       "home": "https://nhandan.vn",
       "ok": true,
-      "recent": 38
+      "recent": 25
     },
     {
       "name": "VnEconomy",
       "home": "https://vneconomy.vn",
       "ok": true,
-      "recent": 9
+      "recent": 5
     },
     {
       "name": "VietnamPlus (TTXVN)",
       "home": "https://www.vietnamplus.vn",
       "ok": true,
-      "recent": 48
+      "recent": 29
     },
     {
       "name": "VTV",
       "home": "https://vtv.vn",
       "ok": true,
-      "recent": 33
+      "recent": 12
     },
     {
       "name": "Tiền Phong",
       "home": "https://tienphong.vn",
       "ok": true,
-      "recent": 37
+      "recent": 18
     },
     {
       "name": "Tin nhanh Chứng khoán",
       "home": "https://www.tinnhanhchungkhoan.vn",
       "ok": true,
-      "recent": 50
+      "recent": 32
     }
   ]
 }
